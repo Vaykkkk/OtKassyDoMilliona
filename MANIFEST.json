@@ -1,0 +1,135 @@
+{
+  "version": "0.4.2",
+  "files": [
+    {
+      "path": "Assets/Game/Core/CreatorMonetizationService.cs",
+      "bytes": 1216,
+      "sha256": "257ef0de41b9d718c20d4dc9c0290b233064af797b947734d956da2f4b20089e"
+    },
+    {
+      "path": "Assets/Game/Core/GameData.cs",
+      "bytes": 5500,
+      "sha256": "2870add66a82fb312d2c22fc86e67b3ffca94c687550c3bbf413569ce44df205"
+    },
+    {
+      "path": "Assets/Game/Core/GameRuntime.cs",
+      "bytes": 10985,
+      "sha256": "c842a1f8ac86893452f8328090c84e339cb45690da16e6dff12784c021777df3"
+    },
+    {
+      "path": "Assets/Game/Core/GameSaveService.cs",
+      "bytes": 6057,
+      "sha256": "f7032f0bd880814cb9775f079179147578febd494b77db3ffd3da28abb6edcee"
+    },
+    {
+      "path": "Assets/Game/Core/PetSleepEventService.cs",
+      "bytes": 691,
+      "sha256": "d6c638064d47375040b80694f0175ea12ce3eef01b960edc269c71a9b03826c3"
+    },
+    {
+      "path": "Assets/Game/Editor/GameRuleSelfTest.cs",
+      "bytes": 5296,
+      "sha256": "81b757f04007cf2b4cba6a434faef0d23f6f9c219b4a635a9e6fe6f35681b35c"
+    },
+    {
+      "path": "Assets/Game/Editor/ProjectRebuildValidator.cs",
+      "bytes": 8640,
+      "sha256": "6c1a25103d98d8413e4274d493499004c198c9af79e28d3359e0c8bd2561c00f"
+    },
+    {
+      "path": "Assets/Game/Editor/WorldRebuildBuilder.cs",
+      "bytes": 53079,
+      "sha256": "1544357aec9dc29fe3453ccc340a9364ffddb4b1346528e0737ba9a25719ba5d"
+    },
+    {
+      "path": "Assets/Game/Player/PlayerController.cs",
+      "bytes": 5750,
+      "sha256": "92ba3ea42315fda23aefc3cf1c56e496eb5105af1d4d4f07e1f70eb01659951e"
+    },
+    {
+      "path": "Assets/Game/Player/PlayerInteractor.cs",
+      "bytes": 3150,
+      "sha256": "177a3d7fee22ec9945c2d18e0bbc54902647980be9f6bc480010becc753244b2"
+    },
+    {
+      "path": "Assets/Game/Shops/ShopRegistry.cs",
+      "bytes": 2629,
+      "sha256": "d7af91c554b48df064971ffee426dcb44ca4efbcd5a5adb24e1ac46ba3bdb5c9"
+    },
+    {
+      "path": "Assets/Game/UI/GameHud.cs",
+      "bytes": 28822,
+      "sha256": "38e3ab20f73e1da421bd9739b6913ca8549159e4b5a109af66793ca258eb6020"
+    },
+    {
+      "path": "Assets/Game/UI/MainMenuController.cs",
+      "bytes": 8446,
+      "sha256": "a94ee6f66733a733b96e5d21dac6a0ef8b8ab8930a68457dd631df1ef640b560"
+    },
+    {
+      "path": "Assets/Game/UI/UiFactory.cs",
+      "bytes": 7128,
+      "sha256": "6d0775b887a53345691d4af1c31c051a781b479268f345cafdfeef5ec752b5ad"
+    },
+    {
+      "path": "Assets/Game/Work/Cashier/CashierService.cs",
+      "bytes": 9558,
+      "sha256": "e348a8dc273571c4afe3801ef8cd8678626fcfc6a9a5c5b6efada31c6f0635a2"
+    },
+    {
+      "path": "Assets/Game/World/InteractionTarget.cs",
+      "bytes": 1467,
+      "sha256": "a593d0a747414d5138ad1e70d50a0bdf702f17fa6c9c002dedddb635a1dacc8b"
+    },
+    {
+      "path": "Assets/Game/World/WorldActionRouter.cs",
+      "bytes": 1708,
+      "sha256": "d39f4e1c85777a7d4f7930a2e36b78edbe2b2ab8fd2df5db6967a727dc54eb6a"
+    },
+    {
+      "path": "Documentation/ARCHITECTURE_RU.md",
+      "bytes": 4516,
+      "sha256": "4907c9ca38a14d82bb955b685f1499e523892802e4c6a12e45a5cac9b74fac57"
+    },
+    {
+      "path": "Documentation/CHANGELOG_v0.4.1_RU.md",
+      "bytes": 2073,
+      "sha256": "378128808231ab06e4112603b4fa0ec1343a71f8318931053aa3eb0bd8ac981e"
+    },
+    {
+      "path": "Documentation/CHANGELOG_v0.4.2_RU.md",
+      "bytes": 1334,
+      "sha256": "eb692edb19f4fb8e3822b82b1d22953362edb20164ea96f6a88c15bfe9215452"
+    },
+    {
+      "path": "Documentation/KNOWN_LIMITATIONS_RU.md",
+      "bytes": 3184,
+      "sha256": "70cbb1b63ee243bc096615a59b5d39b2b397780b67da88210409e03d394ad6d6"
+    },
+    {
+      "path": "Documentation/LEGACY_AUDIT_RU.md",
+      "bytes": 27756,
+      "sha256": "fcade74f1283182fc164357c6fcb167e091e63788a356a59a804231018ed9c22"
+    },
+    {
+      "path": "Documentation/QA_CHECKLIST_RU.md",
+      "bytes": 5351,
+      "sha256": "f71931f8e72d9857c6332bf2755599f318a375309388b7a92c9e2c2a9ee1ecf6"
+    },
+    {
+      "path": "Documentation/STATIC_QA_v0.4.1_RU.md",
+      "bytes": 3476,
+      "sha256": "430067308b2f1f2290f862a2630ae098290da113099024381817d1e641298a8a"
+    },
+    {
+      "path": "Documentation/STATIC_QA_v0.4.2_RU.md",
+      "bytes": 3199,
+      "sha256": "5a173df2d9b982d792768c49eab7ca207590964dbca5eb1035d377d116b918f3"
+    },
+    {
+      "path": "README_RU.md",
+      "bytes": 16281,
+      "sha256": "4229cacb16d7f03d8fd7d205b46faf225e9fd397f05c97a93d212077d806fae5"
+    }
+  ]
+}

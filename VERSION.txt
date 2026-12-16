@@ -1,0 +1,8 @@
+От кассы до миллиона
+Atmosphere & Courier Side-Job Update v0.3.0
+2026-12-15
+
+Base: playable prototype v0.2
+Direction: original winter Moscow neighbourhood atmosphere inspired by broad public description of Courier (itch.io), without copying game assets.
+Includes: atmospheric main menu, visual scene pass, HUD palette pass, dynamic ambient/snow controller, basic ambient pedestrians, courier side-job loop, save data v3.
+Unity Editor compilation is not verified in this packaging environment; validate in Unity Console after extraction.
